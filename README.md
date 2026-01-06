@@ -1,3 +1,4 @@
+
 # 🚨 Emergency Card System - Complete Application
 
 A life-saving emergency medical information system with user-friendly forms to enter all details.
@@ -336,3 +337,4 @@ Complete system with user-friendly forms - no JSON knowledge required!
 ---
 
 **🚑 Stay Safe! Keep Your Emergency Card Ready! 🚑**
+
