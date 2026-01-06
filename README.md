@@ -1,5 +1,5 @@
 
-# 🚨 Emergency Card System - Complete Application
+# 🚨 Emergency info Card System - Complete Application
 
 A life-saving emergency medical information system with user-friendly forms to enter all details.
 
